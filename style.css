@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: sandybrown;
+  color: black;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.blog {
+  width: 1100px;
+  background-color: aliceblue;
+  border: 1px solid sandybrown;
+  border-radius: 10px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.header {
+  width: 550px;
+  padding: 20px;
+  background-color: aliceblue;
+  border: 1px solid sandybrown;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 40px;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 14px;
+  color: black;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  width: 300px;
+  background-color: aliceblue;
+  border: 1px solid sandybrown;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+}
+
+.content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.content h2 {
+  font-size: 18px;
+  color: black;
+}
+
+.date {
+  font-size: 12px;
+  font-weight: 700;
+  color: black;
+}
+
+.content p {
+  font-size: 13px;
+  font-weight: 600;
+  color: black;
+}
+
+.content a {
+  font-size: 13px;
+  font-weight: 600;
+  color: black;
+  text-decoration: none;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 6px 12px;
+}
